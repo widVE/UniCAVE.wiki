@@ -3,3 +3,5 @@ Welcome to the UniCAVE wiki!
 This wiki is still under construction. It will hold documentation on how to use the UniCAVE plugin. Existing documentation from our Wordpress site will be located here, and any documentation for new features will be written as they are added.
 
 If you're looking for info on what's new in the latest version of UniCAVE, [start here](https://github.com/widVE/UniCAVE/wiki/Latest-Changes)!
+
+To download UniCAVE example scenes, see the [Examples](https://github.com/widVE/UniCAVE/wiki/Examples) page.
