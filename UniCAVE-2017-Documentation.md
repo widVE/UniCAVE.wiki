@@ -6,11 +6,11 @@ _Last updated: 3/16/2017_
 
 Contents
 
-[1. Introduction](https://github.com/widVE/UniCAVE/wiki/UniCAVE-2017-Documentation#1-introduction)  
-[2. Installation](https://github.com/widVE/UniCAVE/wiki/UniCAVE-2017-Documentation#2-installation)  
-[3. Modify an Existing Prefab](https://github.com/widVE/UniCAVE/wiki/UniCAVE-2017-Documentation#3-modify-an-existing-prefab)  
-[4. Building and Running the Unity Scene](https://github.com/widVE/UniCAVE/wiki/UniCAVE-2017-Documentation#4-building-and-running-the-unity-scene)  
-[5. Creating a new Immersive Projection Setup](https://github.com/widVE/UniCAVE/wiki/UniCAVE-2017-Documentation#5-making-your-own-immersive-projection-setup)  
+[1. Introduction](#1-introduction)  
+[2. Installation](#2-installation)  
+[3. Modify an Existing Prefab](#3-modify-an-existing-prefab)  
+[4. Building and Running the Unity Scene](#4-building-and-running-the-unity-scene)  
+[5. Creating a new Immersive Projection Setup](#5-making-your-own-immersive-projection-setup)  
 
 ## 1. Introduction
 
