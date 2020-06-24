@@ -35,30 +35,33 @@ Whatever GameObject the `VRPNTrack` script is attached to will be transformed to
 
 ![VRPNTrack script](https://github.com/widVE/UniCAVE/blob/master/Images/image2-768x235.png)
 
-Physical Display 
-For each real display in your CAVE setup, there should be one GameObject with a PhysicalDisplay script attached. The PhysicalDisplay script is designed to be extremely flexible so that it can be used on many types of CAVE setups. The PhysicalDisplay script contains most of the information about a display as it exists in the real world. Below is a labeled example of a PhysicalDisplay. 
+##Physical Display 
 
-The main function of a PhysicalDisplay is to render perform the calculations necessary so that the display in the real world appears as it should. This is accomplished by changing the projection matrix of the cameras on the HeadConfiguration. However, another important function is automatically positioning the window and camera viewports on the screen, so they appear as they should. For example in a dual pipe setup, the left and right eye must appear on different areas of the display for stereo 3D to work correctly; PhysicalDisplay takes care of this automatically (and is configured with the Window Rect, Left Viewport, and Right Viewport options). 
+For each real display in your CAVE setup, there should be one GameObject with a `PhysicalDisplay` script attached. The `PhysicalDisplay` script is designed to be extremely flexible so that it can be used on many types of CAVE setups. The `PhysicalDisplay` script contains most of the information about a display as it exists in the real world. Below is a labeled example of a `PhysicalDisplay`. 
 
- 
+The main function of a `PhysicalDisplay` is to render perform the calculations necessary so that the display in the real world appears as it should. This is accomplished by changing the projection matrix of the cameras on the `HeadConfiguration`. However, another important function is automatically positioning the window and camera viewports on the screen, so they appear as they should. For example in a dual pipe setup, the left and right eye must appear on different areas of the display for stereo 3D to work correctly; `PhysicalDisplay` takes care of this automatically (and is configured with the *Window Rect*, *Left Viewport*, and *Right Viewport* options). 
 
-Label 	Name 	Description 
-(A) 	Manager 	Reference to physical display manager; used for running multiple physical displays in one instance of Unity  
-(B) 	Machine Name 	Which machine to run this physical display on 
-(C) 	Activate All Displays 	Enable exclusive fullscreen on multiple displays* 
-(D) 	Physical Width 	The width of the display in real life (normally in meters) 
-(E) 	Physical Height 	The height of the display in real life (normally in meters) 
-(F) 	Head 	Reference to the HeadConfiguration script used in the CAVE setup 
-(G) 	Use XR Cameras 	When rendering in active stereo mode, use Unity’s default XR cameras** 
-(H) 	Use Render Textures 	Render to textures instead of screen, which can be used for post processing effects 
-(I) 	Exclusive Fullscreen 	Whether this program should run in exclusive fullscreen mode 
-(J) 	Is 3D 	Is this CAVE setup outputting any type of stereo 3D image? 
-(K) 	Dual Pipe 	Is this program a dual pipe stereo setup as opposed to a active stereo setup 
-(L) 	Dual Instance 	(If Dual Pipe Enabled) Should each eye render in a separate instance of Unity  
-(M) 	Window Rect 	The bounds where the window should exist on the screen 
-(N) 	Left Viewport 	(If Dual Pipe Enabled) The bounds where the left eye should render on the screen 
-(O) 	Right Viewport 	(If Dual Pipe Enabled) The bounds where the right eye should render on the screen 
-*As of 11-2-2018, does not work with OpenGL, **Requires making changes to Unity player settings 
+![PhysicalDisplay script](https://github.com/widVE/UniCAVE/blob/master/Images/image3-768x456.png)]
+
+Label | Name | Description
+--- | --- | ---
+(A) | Manager | Reference to physical display manager; used for running multiple physical displays in one instance of Unity  
+(B) | Machine Name | Which machine to run this physical display on 
+(C) | Activate All Displays| Enable exclusive fullscreen on multiple displays* 
+(D) | Physical Width | The width of the display in real life (normally in meters) 
+(E) | Physical Height | The height of the display in real life (normally in meters) 
+(F) | Head | Reference to the HeadConfiguration script used in the CAVE setup 
+(G) | Use XR Cameras | When rendering in active stereo mode, use Unity’s default XR cameras** 
+(H) | Use Render Textures | Render to textures instead of screen, which can be used for post processing effects 
+(I) | Exclusive Fullscreen | Whether this program should run in exclusive fullscreen mode 
+(J) | Is 3D | Is this CAVE setup outputting any type of stereo 3D image? 
+(K) | Dual Pipe | Is this program a dual pipe stereo setup as opposed to a active stereo setup 
+(L) | Dual Instance | (If Dual Pipe Enabled) Should each eye render in a separate instance of Unity  
+(M) | Window Rect | The bounds where the window should exist on the screen 
+(N) | Left Viewport | (If Dual Pipe Enabled) The bounds where the left eye should render on the screen 
+(O) | Right Viewport | (If Dual Pipe Enabled) The bounds where the right eye should render on the screen 
+*\*As of 11-2-2018, does not work with OpenGL*
+*\*\*Requires making changes to Unity player settings*
 
 Physical Display Manager 
 The PhysicalDisplayManager script allows multiple PhysicalDisplay objects to exist within one instance of Unity. For example, if your CAVE setup consists of three displays connected to one machine, your Unity scene would have three PhysicalDisplay objects. Ordinarily one would need to launch three instances of Unity to manage these three displays (this technique can be used for Multi-GPU setups to run each instance of Unity on a different GPU). If these PhysicalDisplay objects are attached to a PhysicalDisplayManager, only one instance of Unity can run which will control all three displays.
