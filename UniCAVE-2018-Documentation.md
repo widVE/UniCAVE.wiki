@@ -16,7 +16,7 @@ Select the `UniCavePlugin.unitypackage` in the PluginFiles directory of the repo
 
 **Important:** Using the Unity Package Manager (Window -> Package Manager), install the “Multiplayer HLAPI” package, which is used for UniCAVE networking.
 
-##2. Creating a basic CAVE setup
+## 2. Creating a basic CAVE setup
 
 There are a number of pre-configured CAVE setups which can be dropped into existing Unity scenes. This document will show the “Single-Monitor” example.
 
