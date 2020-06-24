@@ -57,7 +57,7 @@ With two overlapping projectors, a blend region can be used to seamlessly merge 
 *Initial calibration values.*
 
 
-![Closeup](https://github.com/widVE/UniCAVE/blob/master/Images/photograph5-1-768x576.jpg)
+![Closeup](https://github.com/widVE/UniCAVE/blob/master/Images/photograph5-1-1024x768.jpg)
 *Close up of shader guidlines; the center redlines of each edge should be superimposed on one another.*
 
 
