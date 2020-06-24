@@ -48,6 +48,7 @@ Also it is advised to disable the Unity startup dialog. Turn it off in the *Edit
 To test the program in the editor, press the play button. If you move the *Head Object (3)*, you will see that the camera frustrum follows the *Display Object (4)*, which is correct behavior for a CAVE setup.
 
 ![Moving camera 1]()
+
 ![Moving camera 2]()
 
 If you get a blank screen, your **MachineName** fields may not be set correctly.
