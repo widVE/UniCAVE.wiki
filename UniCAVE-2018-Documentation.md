@@ -8,17 +8,17 @@ This page details how to install and use the UniCAVE-2018 Unity plugin. The foll
 
 Pull or download a zip of the current repository to a desired location.
 
-The plugin can be added to a Unity project by clicking the “Assets” menu within the Unity editor, followed by clicking the “Import Package” sub-menu and choosing Custom Package…
+The plugin can be added to a Unity project by clicking the *Assets* menu within the Unity editor, followed by clicking the *Import Package* sub-menu and choosing *Custom Package…*
 
 Select the `UniCavePlugin.unitypackage` in the PluginFiles directory of the repository or extracted zip.
 
 ![Import package](https://github.com/widVE/UniCAVE/blob/master/Images/import-300x217.png)
 
-**Important:** Using the Unity Package Manager (Window -> Package Manager), install the “Multiplayer HLAPI” package, which is used for UniCAVE networking.
+**Important:** Using the Unity Package Manager (*Window -> Package Manager*), install the **Multiplayer HLAPI** package, which is used for UniCAVE networking.
 
 ## 2. Creating a basic CAVE setup
 
-There are a number of pre-configured CAVE setups which can be dropped into existing Unity scenes. This document will show the “Single-Monitor” example.
+There are a number of pre-configured CAVE setups which can be dropped into existing Unity scenes. This document will show the **Single-Monitor** example.
 
 ![Single Monitor prefab](https://github.com/widVE/UniCAVE/blob/master/Images/example_preconfig-1.png)
 
