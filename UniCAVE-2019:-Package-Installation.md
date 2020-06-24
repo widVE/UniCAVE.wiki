@@ -10,4 +10,4 @@ Navigate to the **UniCAVE/UniCAVE2019/Assets/UniCAVE** directory and select the 
 
 Unity will use this package manifest to add the UniCAVE package to your Unity project. The TextMeshPro and MultiplayerHLAPI packages will be installed automatically as dependencies. 
 
-For more details, see [Installing a Local Package](https://docs.unity3d.com/Manual/upm-ui-local.html) and [Local Paths](https://docs.unity3d.com/Manual/upm-localpath.html).
+For more details, see Unity's docs for [Installing a Local Package](https://docs.unity3d.com/Manual/upm-ui-local.html) and [Local Paths](https://docs.unity3d.com/Manual/upm-localpath.html).
