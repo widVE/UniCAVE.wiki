@@ -1,7 +1,7 @@
 This page details how to install and use the UniCAVE-2018 Unity plugin. The following steps will guide you in creating and testing a simple example. Subsequent pages will explain how to use more complex setups
 
 1. [Installing the UniCAVE-2018 Package](https://github.com/widVE/UniCAVE/wiki/UniCAVE-2018-Documentation#1-installing-the-unicave-2018-package)
-2. [Creating a basic CAVE setup]()
+2. [Creating a basic CAVE setup](https://github.com/widVE/UniCAVE/wiki/UniCAVE-2018-Documentation#2-creating-a-basic-cave-setup)
 3. [Running the program](https://github.com/widVE/UniCAVE/wiki/UniCAVE-2018-Documentation#3-running-the-program)
 
 ## 1. Installing the UniCAVE-2018 Package
