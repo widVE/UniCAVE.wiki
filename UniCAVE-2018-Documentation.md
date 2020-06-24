@@ -35,26 +35,27 @@ This is the simplest possible CAVE setup, which contains 4 essential parts:
 
 This example is already configured to run locally on a single computer, but you must change a few settings for it to work correctly. Namely, you must change the **MachineName** field on the `NetworkManager` object (1) and the `PhysicalDisplay` object (4). In general, all `PhysicalDisplay`, `NetworkInitialization`, and `DisplayManager` scripts will need their **HeadMachine** field to be set.
  
-![NetworkInitialization HeadMachine]()
+![NetworkInitialization HeadMachine](https://github.com/widVE/UniCAVE/blob/master/Images/change_machine_name.png)
 
-![PhysicalDisplay MachineName]()
+![PhysicalDisplay MachineName](https://github.com/widVE/UniCAVE/blob/master/Images/change_machine_name_display.png)
 
 Also it is advised to disable the Unity startup dialog. Turn it off in the *Edit->Project Settings-Player->Resolution and Presentation* panel.
 
-![Unity startup dialog]()
+![Unity startup dialog](https://github.com/widVE/UniCAVE/blob/master/Images/player_settings-189x300.png)
+![Unity player options](https://github.com/widVE/UniCAVE/blob/master/Images/res_dialog-291x300.png)
 
 ## 3. Running the program
 
 To test the program in the editor, press the play button. If you move the *Head Object (3)*, you will see that the camera frustrum follows the *Display Object (4)*, which is correct behavior for a CAVE setup.
 
-![Moving camera 1]()
+![Moving camera 1](https://github.com/widVE/UniCAVE/blob/master/Images/frustrum_original-768x545.png)
 
-![Moving camera 2]()
+![Moving camera 2](https://github.com/widVE/UniCAVE/blob/master/Images/frustrum_moved-768x545.png)
 
 If you get a blank screen, your **MachineName** fields may not be set correctly.
 
 After it is clear that everything is working correctly, you can build the project executable. The *Cave Object (2)* contains a textbox with the Powershell script to correctly launch the executable.
 
-![Powershell script]()
+![Powershell script](https://github.com/widVE/UniCAVE/blob/master/Images/launch_script.png)
 
 This example is basic, but all UniCAVE-2018 setups should work using these steps.
