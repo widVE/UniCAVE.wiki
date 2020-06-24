@@ -28,12 +28,12 @@ Simply drag and drop this prefab into the scene (or hierarchy panel) to import i
 
 This is the simplest possible CAVE setup, which contains 4 essential parts:
 
-1. Network Manager Object, which facilitates communication between multiple computers and displays
-2. CAVE Object
-3. Head Object, which represents the setup’s physical head and contains information about the head position and eye separation
-4. Display Object, which represents the setup’s only display
+1. **Network Manager** object, which facilitates communication between multiple computers and displays
+2. **CAVE** object
+3. **Head** object, which represents the setup’s physical head and contains information about the head position and eye separation
+4. **Display** object, which represents the setup’s only display
 
-This example is already configured to run locally on a single computer, but you must change a few settings for it to work correctly. Namely, you must change the **MachineName** field on the `NetworkManager` object and the `PhysicalDisplay` object. In general, all `PhysicalDisplay`, `NetworkInitialization`, and `DisplayManager` scripts will need their **HeadMachine** field to be set.
+This example is already configured to run locally on a single computer, but you must change a few settings for it to work correctly. Namely, you must change the **MachineName** field on the **Network Manager** object and the **Display** object. In general, all `PhysicalDisplay`, `NetworkInitialization`, and `DisplayManager` scripts will need their **HeadMachine** field to be set.
  
 ![NetworkInitialization HeadMachine](https://github.com/widVE/UniCAVE/blob/master/Images/change_machine_name.png)
 
@@ -46,7 +46,7 @@ Also it is advised to disable the Unity startup dialog. Turn it off in the *Edit
 
 ## 3. Running the program
 
-To test the program in the editor, press the play button. If you move the *Head Object*, you will see that the camera frustrum follows the *Display Object*, which is correct behavior for a CAVE setup.
+To test the program in the editor, press the play button. If you move the **Head** object, you will see that the camera frustrum follows the **Display** object, which is correct behavior for a CAVE setup.
 
 ![Moving camera 1](https://github.com/widVE/UniCAVE/blob/master/Images/frustrum_original-768x545.png)
 
@@ -54,7 +54,7 @@ To test the program in the editor, press the play button. If you move the *Head 
 
 If you get a blank screen, your **MachineName** fields may not be set correctly.
 
-After it is clear that everything is working correctly, you can build the project executable. The *Cave Object* contains a textbox with the Powershell script to correctly launch the executable.
+After it is clear that everything is working correctly, you can build the project executable. The **Cave** object contains a textbox with the Powershell script to correctly launch the executable.
 
 ![Powershell script](https://github.com/widVE/UniCAVE/blob/master/Images/launch_script.png)
 
