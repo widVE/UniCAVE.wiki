@@ -7,5 +7,5 @@ This page contains the documentation for older UniCAVE versions (pre-2019).
 ## UniCAVE 2018:
 
 - [UniCAVE 2018 Installation](./UniCAVE-2018-Installation)
-- [UniCAVE 2018 Script Documentation](./UniCAVE-2018-Script-Documentation)
+- [UniCAVE 2018 Scripts Documentation](./UniCAVE-2018-Scripts-Documentation)
 - [UniCAVE 2018 Features](./UniCAVE-2018-Features)
