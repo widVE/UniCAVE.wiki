@@ -47,11 +47,11 @@ Label | Name | Description
 --- | --- | ---
 (A) | Manager | Reference to physical display manager; used for running multiple physical displays in one instance of Unity  
 (B) | Machine Name | Which machine to run this physical display on 
-(C) | Activate All Displays| Enable exclusive fullscreen on multiple displays* 
+(C) | Activate All Displays| Enable exclusive fullscreen on multiple displays\* 
 (D) | Physical Width | The width of the display in real life (normally in meters) 
 (E) | Physical Height | The height of the display in real life (normally in meters) 
 (F) | Head | Reference to the HeadConfiguration script used in the CAVE setup 
-(G) | Use XR Cameras | When rendering in active stereo mode, use Unity’s default XR cameras** 
+(G) | Use XR Cameras | When rendering in active stereo mode, use Unity’s default XR cameras\*\* 
 (H) | Use Render Textures | Render to textures instead of screen, which can be used for post processing effects 
 (I) | Exclusive Fullscreen | Whether this program should run in exclusive fullscreen mode 
 (J) | Is 3D | Is this CAVE setup outputting any type of stereo 3D image? 
@@ -60,30 +60,37 @@ Label | Name | Description
 (M) | Window Rect | The bounds where the window should exist on the screen 
 (N) | Left Viewport | (If Dual Pipe Enabled) The bounds where the left eye should render on the screen 
 (O) | Right Viewport | (If Dual Pipe Enabled) The bounds where the right eye should render on the screen 
+
 *\*As of 11-2-2018, does not work with OpenGL*
+
 *\*\*Requires making changes to Unity player settings*
 
-Physical Display Manager 
-The PhysicalDisplayManager script allows multiple PhysicalDisplay objects to exist within one instance of Unity. For example, if your CAVE setup consists of three displays connected to one machine, your Unity scene would have three PhysicalDisplay objects. Ordinarily one would need to launch three instances of Unity to manage these three displays (this technique can be used for Multi-GPU setups to run each instance of Unity on a different GPU). If these PhysicalDisplay objects are attached to a PhysicalDisplayManager, only one instance of Unity can run which will control all three displays.
+## Physical Display Manager 
 
-A good example implementation of PhysicalDisplayManager can be found in the DualMonitorOneMachine sample under Prefabs/Basic, in UniCAVE2019.
+The `PhysicalDisplayManager` script allows multiple `PhysicalDisplay` objects to exist within one instance of Unity. For example, if your CAVE setup consists of three displays connected to one machine, your Unity scene would have three `PhysicalDisplay` objects. Ordinarily one would need to launch three instances of Unity to manage these three displays (this technique can be used for Multi-GPU setups to run each instance of Unity on a different GPU). If these `PhysicalDisplay` objects are attached to a `PhysicalDisplayManager`, only one instance of Unity can run which will control all three displays.
 
+A good example implementation of `PhysicalDisplayManager` can be found in the **DualMonitorOneMachine** sample under *Prefabs/Basic*, in UniCAVE2019.
 
+![DualMonitorOneMachine](https://github.com/widVE/UniCAVE/blob/master/Images/media1.png)
 
+![PhysicalDisplayManager script](https://github.com/widVE/UniCAVE/blob/master/Images/media0.png)
 
+## Basic Custom Setup
 
-Basic Custom Setup 
 A basic setup consists of four parts: 
 
+![SampleScene hierarchy](https://github.com/widVE/UniCAVE/blob/master/Images/image4.png)
 
+1. A GameObject with Network Manager script and Network Initialization script (see below) 
+2. A GameObject with UCNetwork script attached 
+3. An assortment of GameObjects with PhysicalDisplay scripts attached 
+4. A GameObject with HeadConfiguration script attached (And often a VRPNTrack script)
 
-(1) A GameObject with Network Manager script and Network Initialization script (see below) 
-(2) A GameObject with UCNetwork script attached 
-(3) An assortment of GameObjects with PhysicalDisplay scripts attached 
-(4) A GameObject with HeadConfiguration script attached (And often a VRPNTrack script)
-Parts (2)-(4) involve simply configuring the respective scripts as described in their sections, but Part (1) involves a few more scripts and configuration. Object (1) in the Basic Setup  
+Parts **2-4** involve simply configuring the respective scripts as described in their sections, but Part **1** involves a few more scripts and configuration.
 
+Object **1** in the Basic Setup:
 
+![Object 1](https://github.com/widVE/UniCAVE/blob/master/Images/image5-768x708.png)
 
 (A) – Disable “Auto Create Player” on the Network Manager Script 
 (B) – Enable “Advanced Configuration”, ensure that “Max Connections” is enough for your setup  
