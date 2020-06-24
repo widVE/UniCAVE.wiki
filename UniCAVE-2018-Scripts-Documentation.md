@@ -1,10 +1,10 @@
 1. [Network Initialization](#network-initialization)
-2. UC Network
-3. Head Configuration
-4. VRPN Track
-5. Physical Display
-6. Physical Display Manager
-7. Basic Custom Setup
+2. [UC Network](#uc-network)
+3. [Head Configuration](#head-configuration)
+4. [VRPN Track](#vrpn-track)
+5. [Physical Display](#physical-display)
+6. [Physical Display Manager](#physical-display-manager)
+7. [Basic Custom Setup](#basic-custom-setup)
 
 ## Network Initialization
 
@@ -20,8 +20,9 @@ This script automatically starts a server or tries to connect to the server, dep
  
 This script needs a reference to a `NetworkManager`, which is Unity 2018’s built in method of managing client server connections. Make sure the `NetworkManager` script is enabled to allow enough connections; under Network Info, Enable *Advanced Configuration* And Ensure *Max Connections* is enough to support all your child nodes. 
 
-UC Network 
-The UCNetwork script should be attached to the root GameObject that represents your CAVE setup. You should only need one UCNetwork script per scene. This script only runs on the head node machine, and is responsible for sending update information to the child node machines. UCNetwork needs a reference to a HeadConfiguration script, so that the HeadConfiguration GameObject can be updated by the server. The GameObject with the UCNetwork script attached can be moved and reoriented throughout the Unity scene, so make sure it is the parent of your PhysicalDisplay and HeadConfiguration GameObjects. 
+## UC Network 
+
+The `UCNetwork` script should be attached to the root GameObject that represents your CAVE setup. You should only need one `UCNetwork` script per scene. This script only runs on the head node machine, and is responsible for sending update information to the child node machines. `UCNetwork` needs a reference to a `HeadConfiguration` script, so that the `HeadConfiguration` GameObject can be updated by the server. The GameObject with the `UCNetwork` script attached can be moved and reoriented throughout the Unity scene, so make sure it is the parent of your `PhysicalDisplay` and `HeadConfiguration` GameObjects. 
 
 Head Configuration 
 The HeadConfiguration script contains eye separation and camera parameters. You should only need one HeadConfiguration script per scene. 
