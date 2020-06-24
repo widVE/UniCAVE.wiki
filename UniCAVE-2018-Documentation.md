@@ -12,7 +12,7 @@ The plugin can be added to a Unity project by clicking the “Assets” menu wit
 
 Select the `UniCavePlugin.unitypackage` in the PluginFiles directory of the repository or extracted zip.
 
-![Import package]()
+![Import package](https://github.com/widVE/UniCAVE/blob/master/Images/import-300x217.png)
 
 **Important:** Using the Unity Package Manager (Window -> Package Manager), install the “Multiplayer HLAPI” package, which is used for UniCAVE networking.
 
