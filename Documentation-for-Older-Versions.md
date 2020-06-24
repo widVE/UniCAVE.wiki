@@ -6,4 +6,4 @@ This page contains the documentation for older UniCAVE versions (pre-2019).
 
 ## UniCAVE 2018:
 
-- [UniCAVE 2018 Documentation](//UniCAVE-2018-Documentation)
+- [UniCAVE 2018 Documentation](./UniCAVE-2018-Documentation)
