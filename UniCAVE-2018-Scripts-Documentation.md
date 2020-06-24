@@ -92,23 +92,29 @@ Object **1** in the Basic Setup:
 
 ![Object 1](https://github.com/widVE/UniCAVE/blob/master/Images/image5-768x708.png)
 
-(A) – Disable “Auto Create Player” on the Network Manager Script 
-(B) – Enable “Advanced Configuration”, ensure that “Max Connections” is enough for your setup  
-(C) – Configure your Network Initialization script as described 
-(D) – For debugging, it is useful to use a ”Network Manager HUD” script to manually start a server or client, which is normally done by the Network Initialization script based on the machine name Unity is currently running on. 
-Additional Command Line Options (blue = UniCAVE, orange = Unity built in) 
+A. Disable “Auto Create Player” on the Network Manager Script
+ 
+B. Enable “Advanced Configuration”, ensure that “Max Connections” is enough for your setup 
+ 
+C. Configure your Network Initialization script as described 
 
-Parameter 	Description 	Valid Options 	Example 
-overrideMachineName 	Launch your application as if it was running with a certain machine name 	Any string 	overrideMachineName MY_HEAD_MACHINE 
-appendMachineName 	Launch your application as if it was running with a string appended to its machine name (useful if you have two instances of Unity running on the same machine but want a different display for each of them) 	Any string 	appendMachineName _left 
-eye 	Which eye a certain instance of your application should render (useful if you have one instance of Unity running per eye) 	{ left, center, right } 	eye right 
-serverAddress 	(Valid only for NetworkInitialization scripts) what network address the server should start on or connect to 	Any IPV4 	serverAddress 192.168.5.8 
-serverPort 	(Valid only for NetworkInitialization scripts) what network address the server should start on or connect to 	Any Integer ∈[1,65535] 	serverPort 1234 
--screen-fullscreen 	Whether to launch the application in exclusive fullscreen mode 	{ 0, 1 } 	-screen-fullscreen 0 
--popupWindow 	Whether to launch the application without borders 	None 	-popupWindow 
--show-screen-selector 	Whether to launch the screen selector window (enabled by default, can be disabled in Edit -> Project Settings -> Player -> Resolution and Presentation -> Display Resolution Dialog) 	None 	-show-screen-selector 
--screen-width 	Width of the window (may be overridden at runtime by PhysicalDisplay) 	Positive Nonzero Integers 	-screen-width 1280 
--screen-height 	Height of the window (may be overridden at runtime by PhysicalDisplay) 	Positive Nonzero Integers 	-screen-width 720 
-Additional Player Settings – Enabling Active Stereo 
+D. For debugging, it is useful to use a `NetworkManagerHUD` script to manually start a server or client, which is normally done by the `NetworkInitialization` script based on the machine name Unity is currently running on.
 
-To enable active stereo setups in Unity: go to Edit -> Project Settings -> Player, then in the Inspector window enable “Virtual Reality Supported”, add “Stereo Display (non head-mounted)” to the list of SDKs, and remove the other SDKs. 
+**Additional Command Line Options (italics = Unity built-in):**
+
+Parameter | Description | Valid Options | Example 
+--- | --- | --- | ---
+overrideMachineName | Launch your application as if it was running with a certain machine name | Any string | overrideMachineName MY_HEAD_MACHINE 
+appendMachineName | Launch your application as if it was running with a string appended to its machine name (useful if you have two instances of Unity running on the same machine but want a different display for each of them) | Any string | appendMachineName _left 
+eye | Which eye a certain instance of your application should render (useful if you have one instance of Unity running per eye) | left, center, right | eye right 
+serverAddress | (Valid only for NetworkInitialization scripts) What network address the server should start on or connect to | Any IPV4 | serverAddress 192.168.5.8 
+serverPort | (Valid only for NetworkInitialization scripts) What network address the server should start on or connect to | Any Integer ∈[1,65535] | serverPort 1234 
+-screen-fullscreen | Whether to launch the application in exclusive fullscreen mode | 0, 1 | -screen-fullscreen 0 
+-popupWindow | Whether to launch the application without borders | None | -popupWindow 
+-show-screen-selector | Whether to launch the screen selector window (enabled by default, can be disabled in Edit -> Project Settings -> Player -> Resolution and Presentation -> Display Resolution Dialog) | None | -show-screen-selector 
+-screen-width | Width of the window (may be overridden at runtime by PhysicalDisplay) | Positive Nonzero Integers | -screen-width 1280 
+-screen-height | Height of the window (may be overridden at runtime by PhysicalDisplay) | Positive Nonzero Integers | -screen-width 720
+
+**Additional Player Settings – Enabling Active Stereo** 
+
+To enable active stereo setups in Unity: go to *Edit->Project Settings->Player* and enable *Virtual Reality Supported*, add *Stereo Display (non head-mounted)* to the list of SDKs, and remove the other SDKs. 
