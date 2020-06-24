@@ -6,7 +6,7 @@ _Last updated: 3/16/2017_
 
 Contents
 
-[1. Introduction](/#1-introduction)  
+[1. Introduction](./#1-introduction)  
 [2. Installation](https://github.com/widVE/UniCAVE/wiki/Version-1.1-Documentation#2-installation)  
 [3. Modify an Existing Prefab](https://github.com/widVE/UniCAVE/wiki/Version-1.1-Documentation#3-modify-an-existing-prefab)  
 [4. Building and Running the Unity Scene](https://github.com/widVE/UniCAVE/wiki/Version-1.1-Documentation#4-building-and-running-the-unity-scene)  
