@@ -20,11 +20,11 @@ Select the `UniCavePlugin.unitypackage` in the PluginFiles directory of the repo
 
 There are a number of pre-configured CAVE setups which can be dropped into existing Unity scenes. This document will show the “Single-Monitor” example.
 
-![Single Monitor prefab]()
+![Single Monitor prefab](https://github.com/widVE/UniCAVE/blob/master/Images/example_preconfig-1.png)
 
 Simply drag and drop this prefab into the scene (or hierarchy panel) to import it. You should see something like this:
 
-![Single Monitor in scene]()
+![Single Monitor in scene](https://github.com/widVE/UniCAVE/blob/master/Images/example_single_monitor-768x360.png)
 
 This is the simplest possible CAVE setup, which contains 4 essential parts:
 
