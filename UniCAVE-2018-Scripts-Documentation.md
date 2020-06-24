@@ -10,15 +10,15 @@
 
 This script automatically starts a server or tries to connect to the server, depending on whether the machine Unity is running on matches the Head Machine option. There are script variables for the server IP (which should be the LAN IP of the head node) and port, both of which can be overridden with command line options: 
 
-Command Line Options:
+**Command Line Options:**
 
-Parameter 	Script Name 	Description 	Example 
-serverAddress 	Server Address 	The IP address the server runs on, and that the child nodes will attempt to connect to 	192.168.1.115 
-serverPort 	Port 	The server port 	7568 
-forceClient 	N/A 	Whether or not to force this instance to run as a client, regardles of machine name (useful for running client and server instances on head machine) 	1 
+| Parameter | Script Name | Description | Example |
+| --- | --- | --- | --- |
+| serverAddress | `ServerAddress` | The IP address the server runs on, and that the child nodes will attempt to connect to | 192.168.1.115 |
+| serverPort | `Port` | server port | 7568 |
+| forceClient | N/A | Whether or not to force this instance to run as a client, regardless of machine name (useful for running client and server instances on head machine) | 1  |
  
-
-This script needs a reference to a NetworkManager, which is Unity 2018’s built in method of managing client server connections. Make sure the NetworkManager script is enabled to allow enough connections; Under Network Info, Enable “Advanced Configuration” And Ensure “Max Connections” is enough to support all your child nodes. 
+This script needs a reference to a `NetworkManager`, which is Unity 2018’s built in method of managing client server connections. Make sure the `NetworkManager` script is enabled to allow enough connections; under Network Info, Enable *Advanced Configuration* And Ensure *Max Connections* is enough to support all your child nodes. 
 
 UC Network 
 The UCNetwork script should be attached to the root GameObject that represents your CAVE setup. You should only need one UCNetwork script per scene. This script only runs on the head node machine, and is responsible for sending update information to the child node machines. UCNetwork needs a reference to a HeadConfiguration script, so that the HeadConfiguration GameObject can be updated by the server. The GameObject with the UCNetwork script attached can be moved and reoriented throughout the Unity scene, so make sure it is the parent of your PhysicalDisplay and HeadConfiguration GameObjects. 
