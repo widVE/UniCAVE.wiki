@@ -35,7 +35,7 @@ Whatever GameObject the `VRPNTrack` script is attached to will be transformed to
 
 ![VRPNTrack script](https://github.com/widVE/UniCAVE/blob/master/Images/image2-768x235.png)
 
-##Physical Display 
+## Physical Display 
 
 For each real display in your CAVE setup, there should be one GameObject with a `PhysicalDisplay` script attached. The `PhysicalDisplay` script is designed to be extremely flexible so that it can be used on many types of CAVE setups. The `PhysicalDisplay` script contains most of the information about a display as it exists in the real world. Below is a labeled example of a `PhysicalDisplay`. 
 
