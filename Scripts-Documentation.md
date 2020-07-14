@@ -14,11 +14,11 @@ This script automatically starts a server or tries to connect to the server, dep
 
 **Command Line Options:**
 
-| Parameter | Script Name | Description | Example |
-| --- | --- | --- | :---: |
-| serverAddress | `ServerAddress` | The IP address the server runs on. Child nodes will attempt to connect to this address. | `192.168.1.115` |
-| serverPort | `Port` | Server port. | `7568` |
-| forceClient | *N/A* | Whether or not to force this instance to run as a client, regardless of machine name (useful for running client and server instances on head machine). | `1`  |
+| Parameter | Description | Example |
+| --- | --- | :---: |
+| serverAddress | The IP address the server runs on. Child nodes will attempt to connect to this address. | `192.168.1.115` |
+| serverPort | Server port. | `7568` |
+| forceClient | Whether or not to force this instance to run as a client, regardless of machine name (useful for running client and server instances on head machine). | `1`  |
  
 This script needs a reference to a `NetworkManager`, which is Unity 2018’s built in method of managing client server connections. Make sure the `NetworkManager` script is enabled to allow enough connections; under Network Info, Enable *Advanced Configuration* And Ensure *Max Connections* is enough to support all your child nodes. 
 
