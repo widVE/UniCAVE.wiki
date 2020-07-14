@@ -76,7 +76,7 @@ Use Specific Display | Whether this program should run in exclusive fullscreen m
 Is 3D | Is this CAVE setup outputting any type of stereo 3D image?
 Dual Pipe | Is this program a dual pipe stereo setup (as opposed to a active stereo setup)?
 Dual Instance | (If Dual Pipe Enabled) Should each eye render in a separate instance of Unity.
-Window Rect | The bounds where the window should exist on the screen.
+Window Bounds | The bounds where the window should exist on the screen.
 Left Viewport | *(If Dual Pipe Enabled)* The bounds where the left eye should render on the screen.
 Right Viewport | *(If Dual Pipe Enabled)* The bounds where the right eye should render on the screen.
 
