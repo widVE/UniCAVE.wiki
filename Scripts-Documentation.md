@@ -72,7 +72,7 @@ Height | The height of the display in real life (in meters).
 Head | Reference to the HeadConfiguration script used in the CAVE setup.
 Use XR Cameras | When rendering in active stereo mode, use Unity’s default XR cameras.\*\*
 Use Render Textures | Render to textures instead of screen, which can be used for post processing effects.
-Exclusive Fullscreen | Whether this program should run in exclusive fullscreen mode.
+Use Specific Display | Whether this program should run in exclusive fullscreen mode.
 Is 3D | Is this CAVE setup outputting any type of stereo 3D image?
 Dual Pipe | Is this program a dual pipe stereo setup (as opposed to a active stereo setup)?
 Dual Instance | (If Dual Pipe Enabled) Should each eye render in a separate instance of Unity.
