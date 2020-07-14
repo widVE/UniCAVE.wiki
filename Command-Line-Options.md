@@ -1,4 +1,4 @@
-**Command Line Options:**
+The following command line options can be used with the UniCAVE plugin:
 
 Parameter | Description | Valid Options | Example 
 --- | --- | --- | ---
