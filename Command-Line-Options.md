@@ -1,5 +1,4 @@
-The following command line options can be used with the UniCAVE plugin:
-See all of Unity's available command line options [here](https://docs.unity3d.com/Manual/CommandLineArguments.html).
+The following command line options can be used with the UniCAVE plugin. See all of Unity's available command line options [here](https://docs.unity3d.com/Manual/CommandLineArguments.html).
 
 Parameter | Description | Valid Options | Example 
 --- | --- | --- | ---
