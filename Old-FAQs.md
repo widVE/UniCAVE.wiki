@@ -1,3 +1,5 @@
+Trying to run an older version of UniCAVE? These frequently asked questions may be of some help. These questions and answers have been taken from the old UniCAVE website.
+
 Have a question not answered here? Feel free to [contact us](https://widve.github.io/UniCAVE/pages/contact.html).
 
 ### Stereo and Windows 7
