@@ -1,5 +1,9 @@
 This page contains the documentation for older UniCAVE versions (pre-2019).
 
+## General:
+
+- [FAQ's for older versions](./Old-FAQs)
+
 ## UniCAVE 2017:
 
 - [UniCAVE 2017 Documentation (Version 1.1)](./UniCAVE-2017-Documentation)
