@@ -5,7 +5,7 @@ Have a question not answered here? Feel free to [contact us](https://widve.githu
 ### Stereo and Windows 7
 
 It’s come to our attention that the Virtual Reality Supported stereoscopic non-head mounted option for a DirectX build doesn’t work in Windows versions prior to 8.1 Users running Windows 7 should turn to an OpenGL build using the glIntercept dll stereo plugin.
-Further information: [docs.unity3d.com/Manual/XR.html](https://docs.unity3d.com/Manual/XR.html)
+Further information: <https://docs.unity3d.com/Manual/XR.html>
 
 
 ### MSAA in Unity 2017
