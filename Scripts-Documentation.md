@@ -1,10 +1,12 @@
 1. [Network Initialization](#network-initialization)
-2. [UC Network](#uc-network)
-3. [Head Configuration](#head-configuration)
-4. [VRPN Track](#vrpn-track)
-5. [Physical Display](#physical-display)
-6. [Physical Display Manager](#physical-display-manager)
-7. [Basic Custom Setup](#basic-custom-setup)
+2. [Network Video](#network-video)
+3. [UC Network](#uc-network)
+4. [Head Configuration](#head-configuration)
+5. [VRPN Track](#vrpn-track)
+6. [VRPN Input](#vrpn-input)
+7. [Physical Display](#physical-display)
+8. [Physical Display Manager](#physical-display-manager)
+9. [Basic Custom Setup](#basic-custom-setup)
 
 ## Network Initialization
 
@@ -15,53 +17,68 @@ This script automatically starts a server or tries to connect to the server, dep
 **Command Line Options:**
 
 | Parameter | Description | Example |
-| --- | --- | :---: |
+| --- | --- | --- |
 | serverAddress | The IP address the server runs on. Child nodes will attempt to connect to this address. | `192.168.1.115` |
 | serverPort | Server port. | `7568` |
 | forceClient | Whether or not to force this instance to run as a client, regardless of machine name (useful for running client and server instances on head machine). | `1`  |
  
 This script needs a reference to a `NetworkManager`, which is the Unity Multiplayer HLAPI package's built in method of managing client server connections. Make sure the `NetworkManager` script is enabled to allow enough connections; under Network Info, Enable *Advanced Configuration* And Ensure *Max Connections* is enough to support all your child nodes. 
 
+## Network Video
+
+![NetworkVideo script](https://github.com/widVE/UniCAVE/blob/master/Images/Scripts/NetworkVideo.png)
+
+The `NetworkVideo` script is used to synchronize video playback across multiple machines.
+
 ## UC Network 
+
+![UCNetworkscript](https://github.com/widVE/UniCAVE/blob/master/Images/Scripts/UCNetwork.png)
 
 The `UCNetwork` script should be attached to the root GameObject that represents your CAVE setup. You should only need one `UCNetwork` script per scene. This script only runs on the head node machine, and is responsible for sending update information to the child node machines. `UCNetwork` needs a reference to a `HeadConfiguration` script, so that the `HeadConfiguration` GameObject can be updated by the server. The GameObject with the `UCNetwork` script attached can be moved and reoriented throughout the Unity scene, so make sure it is the parent of your `PhysicalDisplay` and `HeadConfiguration` GameObjects. 
 
 ## Head Configuration 
-The `HeadConfiguration` script contains eye separation and camera parameters. You should only need one `HeadConfiguration` script per scene. 
 
-![HeadConfiguration script](https://github.com/widVE/UniCAVE/blob/master/Images/image1-768x120.png)
+![HeadConfiguration script](https://github.com/widVE/UniCAVE/blob/master/Images/Scripts/HeadConfiguration.png)
+
+The `HeadConfiguration` script contains eye separation and camera parameters. You should only need one `HeadConfiguration` script per scene. 
 
 ## VRPN Track
 
+![VRPNTrack script](https://github.com/widVE/UniCAVE/blob/master/Images/Scripts/VRPNTrack.png)
+
 Whatever GameObject the `VRPNTrack` script is attached to will be transformed to have the position and orientation of the real life tracker. For example, if you have a VRPN tracker attached to a user’s head or glasses, you can put attach a `VRPNTrack` script to your head object. 
 
-![VRPNTrack script](https://github.com/widVE/UniCAVE/blob/master/Images/image2-768x235.png)
+## VRPN Input
+
+![VRPNInput script](https://github.com/widVE/UniCAVE/blob/master/Images/Scripts/VRPNInput.png)
+
+The `VRPNInput` script is used to receive input from a tracked controller or other device.
 
 ## Physical Display 
+
+![PhysicalDisplay script](https://github.com/widVE/UniCAVE/blob/master/Images/Scripts/PhysicalDisplay.png)
 
 For each real display in your CAVE setup, there should be one GameObject with a `PhysicalDisplay` script attached. The `PhysicalDisplay` script is designed to be extremely flexible so that it can be used on many types of CAVE setups. The `PhysicalDisplay` script contains most of the information about a display as it exists in the real world. Below is a labeled example of a `PhysicalDisplay`. 
 
 The main function of a `PhysicalDisplay` is to render perform the calculations necessary so that the display in the real world appears as it should. This is accomplished by changing the projection matrix of the cameras on the `HeadConfiguration`. However, another important function is automatically positioning the window and camera viewports on the screen, so they appear as they should. For example in a dual pipe setup, the left and right eye must appear on different areas of the display for stereo 3D to work correctly; `PhysicalDisplay` takes care of this automatically (and is configured with the *Window Rect*, *Left Viewport*, and *Right Viewport* options). 
 
-![PhysicalDisplay script](https://github.com/widVE/UniCAVE/blob/master/Images/image3-768x456.png)]
-
-Label | Name | Description
---- | --- | ---
-(A) | Manager | Reference to physical display manager; used for running multiple physical displays in one instance of Unity  
-(B) | Machine Name | Which machine to run this physical display on 
-(C) | Activate All Displays| Enable exclusive fullscreen on multiple displays\* 
-(D) | Physical Width | The width of the display in real life (normally in meters) 
-(E) | Physical Height | The height of the display in real life (normally in meters) 
-(F) | Head | Reference to the HeadConfiguration script used in the CAVE setup 
-(G) | Use XR Cameras | When rendering in active stereo mode, use Unity’s default XR cameras\*\* 
-(H) | Use Render Textures | Render to textures instead of screen, which can be used for post processing effects 
-(I) | Exclusive Fullscreen | Whether this program should run in exclusive fullscreen mode 
-(J) | Is 3D | Is this CAVE setup outputting any type of stereo 3D image? 
-(K) | Dual Pipe | Is this program a dual pipe stereo setup as opposed to a active stereo setup 
-(L) | Dual Instance | (If Dual Pipe Enabled) Should each eye render in a separate instance of Unity  
-(M) | Window Rect | The bounds where the window should exist on the screen 
-(N) | Left Viewport | (If Dual Pipe Enabled) The bounds where the left eye should render on the screen 
-(O) | Right Viewport | (If Dual Pipe Enabled) The bounds where the right eye should render on the screen 
+Parameter | Description
+--- | ---
+Manager | Reference to physical display manager; used for running multiple physical displays in one instance of Unity.
+Machine Name | Which machine to run this physical display on.
+Activate All Displays| Enable exclusive fullscreen on multiple displays\*.
+Width | The width of the display in real life (in meters).
+Height | The height of the display in real life (in meters).
+Head | Reference to the HeadConfiguration script used in the CAVE setup.
+Use XR Cameras | When rendering in active stereo mode, use Unity’s default XR cameras\*\*.
+Use Render Textures | Render to textures instead of screen, which can be used for post processing effects.
+Exclusive Fullscreen | Whether this program should run in exclusive fullscreen mode.
+Is 3D | Is this CAVE setup outputting any type of stereo 3D image?
+Dual Pipe | Is this program a dual pipe stereo setup (as opposed to a active stereo setup)?
+Dual Instance | (If Dual Pipe Enabled) Should each eye render in a separate instance of Unity.
+Window Rect | The bounds where the window should exist on the screen.
+Left Viewport | *(If Dual Pipe Enabled)* The bounds where the left eye should render on the screen.
+Right Viewport | *(If Dual Pipe Enabled)* The bounds where the right eye should render on the screen.
 
 *\*As of 11-2-2018, does not work with OpenGL*
 
