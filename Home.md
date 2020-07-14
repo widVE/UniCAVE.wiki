@@ -14,4 +14,6 @@ To download UniCAVE example scenes, see the [Examples](./Examples) page.
 
 Documentation for the various UniCAVE scripts can be found [here](./Scripts-Documentation).
 
+UniCAVE supports various command line options; they can be viewed [here](./Command-Line-Options).
+
 For documentation for older UniCAVE versions, see [Documentation for Older Versions](./Documentation-for-Older-Versions).
