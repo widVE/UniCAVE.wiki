@@ -19,7 +19,6 @@ Here are some things to check:
 
 Machine name variables on scripts are case sensitive.  Make sure the names and variable names match up directly.
 The MasterTrackingData’s Multiple Display checkbox should be checked if you are using several displays with a DirectX build.
-If you still have issues feel free to [contact us](contact.html).
 
 
 ### Do I need a certain version of Unity3D to use this plugin?
