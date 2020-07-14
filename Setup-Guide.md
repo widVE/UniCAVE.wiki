@@ -31,3 +31,20 @@ Various command line options are available to customize your setup. See them [he
 **Additional Player Settings – Enabling Active Stereo** 
 
 To enable active stereo setups in Unity: go to *Edit->Project Settings->Player* and enable *Virtual Reality Supported*, add *Stereo Display (non head-mounted)* to the list of SDKs, and remove the other SDKs. 
+
+## Dual Monitor Setup
+
+Setting up UniCAVE to run on a single machine with two displays is relatively straightforward. An example is included with the **DualMonitorOneMachine** prefab in the Prefabs folder of the UniCAVE plugin.
+
+![Dual monitor setup](https://github.com/widVE/UniCAVE/blob/master/Images/dmom_1.png)
+
+The prefab contains the following components:
+
+![Dual monitor setup](https://github.com/widVE/UniCAVE/blob/master/Images/dmom_2.png)
+
+1. Network Manager
+2. CAVE parent object
+3. Head Configuration object
+4. Physical Display Manager
+5. Physical Displays for the left and right screens
+
