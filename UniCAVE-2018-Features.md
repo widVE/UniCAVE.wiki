@@ -49,29 +49,29 @@ With two overlapping projectors, a blend region can be used to seamlessly merge 
 
 ## Proof of Concept for multi-projector calibration
 
-![Original projector overlap](https://github.com/widVE/UniCAVE/blob/master/Images/photograph4-1-768x576.jpg)
+![Original projector overlap](https://github.com/widVE/UniCAVE/blob/master/Images/photograph4-1-768x576.jpg)  
 *Original projector overlap; This level of distortion is unacceptable.*
 
 
-![Initial calibration](https://github.com/widVE/UniCAVE/blob/master/Images/photograph3-1-768x576.jpg)
+![Initial calibration](https://github.com/widVE/UniCAVE/blob/master/Images/photograph3-1-768x576.jpg)  
 *Initial calibration values.*
 
 
-![Closeup](https://github.com/widVE/UniCAVE/blob/master/Images/photograph5-1-1024x768.jpg)
+![Closeup](https://github.com/widVE/UniCAVE/blob/master/Images/photograph5-1-1024x768.jpg)  
 *Close up of shader guidlines; the center redlines of each edge should be superimposed on one another.*
 
 
-![Outer edge correction](https://github.com/widVE/UniCAVE/blob/master/Images/photograph6-1-768x576.jpg)
+![Outer edge correction](https://github.com/widVE/UniCAVE/blob/master/Images/photograph6-1-768x576.jpg)  
 *Outer edges moved to correct locations.*
 
 
-![More correction](https://github.com/widVE/UniCAVE/blob/master/Images/photograph2-1-768x576.jpg)
+![More correction](https://github.com/widVE/UniCAVE/blob/master/Images/photograph2-1-768x576.jpg)  
 *More vertices corrected.*
 
 
-![Final correction](https://github.com/widVE/UniCAVE/blob/master/Images/photograph7-1-768x576.jpg)
+![Final correction](https://github.com/widVE/UniCAVE/blob/master/Images/photograph7-1-768x576.jpg)  
 *All vertices in correct locations.*
 
 
-![Final result](https://github.com/widVE/UniCAVE/blob/master/Images/photograph-1-768x576.jpg)
+![Final result](https://github.com/widVE/UniCAVE/blob/master/Images/photograph-1-768x576.jpg)  
 *Shader debug disabled, showing final result. Due to nonlinear effects of a mis-oriented projector, it is impossible to achieve a perfect seamless effect. To do that, the original projector regions would need to be perfectly rectangular.*
