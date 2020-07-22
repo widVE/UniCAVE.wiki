@@ -70,6 +70,10 @@ To ensure a seamless image, the resolution, size, and position of the displays h
 
 *Note: your project must be using DirectX in order to support identifying displays by their number. Make sure this is the selected Graphics API in Project Settings->Player->Other Settings->Rendering. If you are not using the correct API, Unity will display an error message in the console.*
 
+![Custom setup](https://github.com/widVE/UniCAVE/blob/master/Images/SetupGuide/dm_custom_setup.png)
+
+Here's what my setup looks like in the Scene view.
+
 ![Editor preview](https://github.com/widVE/UniCAVE/blob/master/Images/SetupGuide/dm_test_editor.png)
 
 You can test the positioning of your displays in the Editor by entering playmode and opening multiple Game tabs. Simply maximize a tab in each display and set the Display number (in the upper left corner) to match each `PhysicalDisplay`. This won't be entirely accurate because Unity's menu bar takes up some space, but it's a good way to check you've entered the right values.
