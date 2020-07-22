@@ -65,3 +65,15 @@ The Head Configuration component needs to be given a reference to a Camera prefa
 For two monitors, we need two `PhysicalDisplays`. In this case, no `PhysicalDisplayManager` is needed. Instead, each `PhysicalDisplay` has its 'UseSpecificDisplay` option checked. The left display is set to 0 (for Display 1) and the right display is set to 1 (for Display 2).
 
 To ensure a seamless image, the resolution, size, and position of the displays have to be entered as well. In this case, the two monitors are different resolutions and sizes. Simply measure your displays and enter those values (in meters) into the appropriate boxes: `Width` and `Height` for the physical dimensions of your display, `WindowBounds X` and `Y` for the pixel offsets of each display in Windows, and `WindowBounds W` and `H` for the horizontal and vertical resolution of each display in pixels.
+
+![OpenGL error](https://github.com/widVE/UniCAVE/blob/master/Images/SetupGuide/opengl_multidisplay.png)
+
+*Note: your project must be using DirectX in order to support identifying displays by their number. Make sure this is the selected Graphics API in Project Settings->Player->Other Settings->Rendering. If you are not using the correct API, Unity will display an error message in the console.*
+
+![Editor preview](https://github.com/widVE/UniCAVE/blob/master/Images/SetupGuide/dm_test_editor.png)
+
+You can test the positioning of your displays in the Editor by entering playmode and opening multiple Game tabs. Simply maximize a tab in each display and set the Display number (in the upper left corner) to match each `PhysicalDisplay`. This won't be entirely accurate because Unity's menu bar takes up some space, but it's a good way to check you've entered the right values.
+
+![Build](https://github.com/widVE/UniCAVE/blob/master/Images/SetupGuide/dm_test_build.png)
+
+When ready, make a build as a final test. If everything is setup correctly, both displays should run in fullscreen and display a seamless image. It looks offset in the screenshot, but due to the different resolutions and physical dimensions of my setup, the final display is seamless.
