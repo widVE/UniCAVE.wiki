@@ -70,6 +70,8 @@ To ensure a seamless image, the resolution, size, and position of the displays h
 
 *Note: your project must be using DirectX in order to support identifying displays by their number. Make sure this is the selected Graphics API in Project Settings->Player->Other Settings->Rendering. If you are not using the correct API, Unity will display an error message in the console.*
 
+### Testing your Setup
+
 ![Custom setup](https://github.com/widVE/UniCAVE/blob/master/Images/SetupGuide/dm_custom_setup.png)
 
 Here's what my setup looks like in the Scene view.
