@@ -42,22 +42,25 @@ The prefab contains the following components:
 
 ![Dual monitor setup](https://github.com/widVE/UniCAVE/blob/master/Images/SetupGuide/dmom_hierarchy.png)
 
-1. Network Manager
-2. CAVE parent object
-3. Head Configuration object
-4. Physical Displays for the left and right screens
+#### Network Manager
 
 ![Network Manager](https://github.com/widVE/UniCAVE/blob/master/Images/SetupGuide/dmom_nm.png)
 
 The Network Manager simply needs to be setup with a `MachineName` matching your local machine. This same `MachineName` will be used for both `PhysicalDisplays`.
 
+#### CAVE
+
 ![CAVE object](https://github.com/widVE/UniCAVE/blob/master/Images/SetupGuide/dmom_c.png)
 
 The CAVE object simply serves as an organizational object that holds the necessary  `UCNetwork` component.
 
+#### Head Configuration
+
 ![Head Configuration](https://github.com/widVE/UniCAVE/blob/master/Images/SetupGuide/dmom_hc.png)
 
 The Head Configuration component needs to be given a reference to a Camera prefab. These Cameras will be spawned for each `PhysicalDisplay` when entering play mode.
+
+#### Physical Displays
 
 ![Left Physical Display](https://github.com/widVE/UniCAVE/blob/master/Images/SetupGuide/dmom_pdl.png)
 ![Right Physical Display](https://github.com/widVE/UniCAVE/blob/master/Images/SetupGuide/dmom_pdr.png)
