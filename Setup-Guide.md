@@ -47,7 +47,21 @@ The prefab contains the following components:
 3. Head Configuration object
 4. Physical Displays for the left and right screens
 
+![Network Manager](https://github.com/widVE/UniCAVE/blob/master/Images/SetupGuide/dmom_nm.png)
 
+The Network Manager simply needs to be setup with a `MachineName` matching your local machine. This same `MachineName` will be used for both `PhysicalDisplays`.
 
-The Network Manager simply needs to be setup with a `MachineName` matching your local machine. This same `MachineName` will be used for both `PhysicalDisplay`s.
+![CAVE object](https://github.com/widVE/UniCAVE/blob/master/Images/SetupGuide/dmom_c.png)
 
+The CAVE object simply serves as an organizational object that holds the necessary  `UCNetwork` component.
+
+![Head Configuration](https://github.com/widVE/UniCAVE/blob/master/Images/SetupGuide/dmom_hc.png)
+
+The Head Configuration component needs to be given a reference to a Camera prefab. These Cameras will be spawned for each `PhysicalDisplay` when entering play mode.
+
+![Left Physical Display](https://github.com/widVE/UniCAVE/blob/master/Images/SetupGuide/dmom_pdl.png)
+![Right Physical Display](https://github.com/widVE/UniCAVE/blob/master/Images/SetupGuide/dmom_pdr.png)
+
+For two monitors, we need two `PhysicalDisplays`. In this case, no `PhysicalDisplayManager` is needed. Instead, each `PhysicalDisplay` has its 'UseSpecificDisplay` option checked. The left display is set to 0 (for Display 1) and the right display is set to 1 (for Display 2).
+
+To ensure a seamless image, the resolution, size, and position of the displays have to be entered as well. In this case, the two monitors are different resolutions and sizes. Simply measure your displays and enter those values (in meters) into the appropriate boxes: `Width` and `Height` for the physical dimensions of your display, `WindowBounds X` and `Y` for the pixel offsets of each display in Windows, and `WindowBounds W` and `H` for the horizontal and vertical resolution of each display in pixels.
