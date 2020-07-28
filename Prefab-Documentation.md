@@ -2,9 +2,31 @@ This page contains a description of some of our homemade UniCAVE setups. These s
 
 1. [6-Sided CAVE](#6-sided-cave)
 2. [PowerWall](#powerwall)
+3. [DSCVR System](#dscvr-system)
 
 ## 6-Sided CAVE
 **Prefab: UW/C6_DualPipe_6PC_2GPU**
 
+![CAVE image]()
+
+This prefab supports our six-sided CAVE system. Each side is a 9.5 foot square.
+
+![CAVE prefab image]()
+
 ## PowerWall
 **Prefab: UW/UW_PowerWall**
+
+![PowerWall image]()
+
+This prefab supports our PowerWall. It consists of a single rear projection screen, the same size as one of our CAVE walls. The image is produced by six individual projectors, calibrated to produce a seamless image.
+
+!PowerWall prefab image]()
+
+## DSCVR System
+**Prefab: UW/Tiled_TopBottom_20Displays_10PC**
+
+![DSCVR System image]()
+
+This prefab supports our 20-screen display setup, the DSCVR System. More information about the system can be found at: <https://blogs.discovery.wisc.edu/kponto/dscvr/>.
+
+![DSCVR System prefab]()
