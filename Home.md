@@ -16,4 +16,6 @@ Documentation for the various UniCAVE scripts can be found [here](./Scripts-Docu
 
 UniCAVE supports various command line options; they can be viewed [here](./Command-Line-Options).
 
+Descriptions of several of our example prefab systems can be found [here](Prefab-Documentation).
+
 For documentation for older UniCAVE versions, see [Documentation for Older Versions](./Documentation-for-Older-Versions).
