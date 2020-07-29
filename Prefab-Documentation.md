@@ -30,3 +30,11 @@ This prefab supports our PowerWall. It consists of a single rear projection scre
 This prefab supports our 20-screen display setup, the DSCVR System. More information about the system can be found at: <https://blogs.discovery.wisc.edu/kponto/dscvr/>.
 
 ![DSCVR System prefab]()
+
+![Hierarchy]()
+
+The prefab consists of ten `PhysicalDisplayManagers`, each with two `PhysicalDisplays`, as well as an additional `PhysicalDisplay` for the head node.
+
+![Dual display example]()
+
+Each unit consists of two displays, one above and one below. These two displays run on a single machine. The `PhysicalDisplayManager` is set to fullscreen mode.
