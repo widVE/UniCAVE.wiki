@@ -20,7 +20,7 @@ There is a single `PhysicalDisplay` for each screen: front, back, left, right, f
 ## PowerWall
 **Prefab: UW/UW_PowerWall**
 
-![PowerWall image](https://github.com/widVE/UniCAVE/blob/master/Images/Prefabs/powerwall.png)
+![PowerWall image](https://github.com/widVE/UniCAVE/blob/master/Images/Prefabs/powerwall.jpg)
 
 This prefab supports our PowerWall. It consists of a single rear projection screen, the same size as one of our CAVE walls. The image is produced by six individual projectors, calibrated to produce a seamless image. More information about the PowerWall calibration process can be found [here](UniCAVE-2018-Features#proof-of-concept-for-multi-projector-calibration).
 
