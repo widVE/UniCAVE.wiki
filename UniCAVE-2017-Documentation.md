@@ -26,7 +26,7 @@ The plugin can be added to a Unity project by clicking the “Assets” menu wit
 
 Select the UniCavePlugin.unitypackage in the PluginFiles directory of the repository or extracted zip.
 
-![.unitypackage file installation](https://github.com/widve/UniCAVE/blob/master/Images/import-300x217.png)
+![.unitypackage file installation](Images/import-300x217.png)
 
 Upon importing the package, several assets will appear in a new folder titled “UniCave” in sub folders called Plugins, Prefabs, Scripts, and Materials directories in your project.
 
@@ -42,7 +42,7 @@ First, drag and drop a prefab that matches your physical display setup into your
 
 Click on the root object of the prefab that you just dragged in. There should be a script called **Networking Sync** on the object.  If you are running the UniCAVE plugin across a cluster of machines, keep this script on the object, if not, you can remove the script.
 
-![Networking Sync config](https://github.com/widve/UniCAVE/blob/master/Images/config-node.png)
+![Networking Sync config](Images/config-node.png)
 
 For a cluster setup, **__three fields exist in this script that should be edited__** (highlighted above in the blue oval), depending on your immersive projection setup.
 
@@ -52,7 +52,7 @@ For a cluster setup, **__three fields exist in this script that should be edited
 
 An optional setting that can be edited is the “Network Updates per Second” which will alter how fast Unity’s networking system updates, which can have an influence on distributed rendering in a cluster.
 
-![Master Tracking Data script](https://github.com/widve/UniCAVE/blob/master/Images/master-config.png)
+![Master Tracking Data script](Images/master-config.png)
 
 Another script called **Master Tracking Data** contains several global settings for the immersive projection display setup.
 
@@ -62,7 +62,7 @@ Another script called **Master Tracking Data** contains several global settings 
 - Left stereo first (default = true) determines which eye Unity will render first, this should be set to match whichever eye is displayed first via the settings on your projectors or 3D monitors.
 - The rest of the settings (Eye Offsets, clear flags, near/far clip, background color) all serve as shortcuts for editing properties across all cameras that are within the hierarchy of the immersive display projection prefab. To sync edits made to Master Tracking Data to all of the cameras, right click on the title of the script and choose “Sync Camera Settings”
 
-![VRPNTrack script](https://github.com/widve/UniCAVE/blob/master/Images/vrpn.png)
+![VRPNTrack script](Images/vrpn.png)
 
 Several **VRPNTrack** scripts exist on different objects in the hierarchy. This script connects a particular tracked channel to an object in Unity.  For example, by default the object “Tracker Rotation” obtains the tracked rotation (check box “Track Rotation” is on) returned by VRPN for channel 0.
 
@@ -72,11 +72,11 @@ Most of the prefabs are setup to use a CAVE wand-style input device for basic na
 
 - “Holder” should have a reference back to the root object in the prefab hierarchy, this allows the basic navigation – holder only needs to be set for the “WandControls” object.
 
-![ProjectionPlane example](https://github.com/widve/UniCAVE/blob/master/Images/projectionplane.png)
+![ProjectionPlane example](Images/projectionplane.png)
 
 The final script to edit is **Projection Plane** which exists on each child of the “Camera Holder” object within the hierarchy. In many of the prefabs, each child of “Camera Holder” defines the link between the plane geometry used to setup the physical projection geometry, and the cameras being used to render to that surface.  In each script, “Machine Name” should be set to the machine name of the PC that drives the associated display as defined by the geometry of the “Plane” object that this scripts references.  For example, if one machine in your setup drives a front wall, the **Projection** Plane script on the “Frontcam” object’s “Machine Name” variable should be set to that machine’s name.  If another machine drives a floor wall, the **Projection Plane** script on the “FloorCam” object should be set to the floor machine.  In situations where a single machine drives several walls, just set each “Machine Name” variable to that same machine name.
 
-![VRPN script](https://github.com/widve/UniCAVE/blob/master/Images/vrpn-cs-768x557.png)
+![VRPN script](Images/vrpn-cs-768x557.png)
 
 Next some adjustments need to be made within the **VRPN.cs** script inside of the Scripts folder. The two functions **vrpnTrackerPos** and **vrpnTrackerRot** should be adjusted to reflect the transformation from your tracking system to Unity’s world space (z in/out, y up/down, x left/right).  Any sort of tracking system offset from your CAVE can be done in the **vrpnTrackerPos** function while any rotation can be done in **vrpnTrackerRot**.  Our system’s default values may work, but probably not.
 
@@ -84,7 +84,7 @@ Next some adjustments need to be made within the **VRPN.cs** script inside of th
 
 After adapting the UniCave Plugin to your scene, you are ready to build the executable.  The plugin currently supports Windows and Linux compilation.  32 or 64 bit compilation is supported for either OS.  Before building your scene, there are some Player Settings configurations that should be set for correct functionality of the plugin.
 
-![Virtual Reality Supported checkbox](https://github.com/widve/UniCAVE/blob/master/Images/playersettings-768x469.png)
+![Virtual Reality Supported checkbox](Images/playersettings-768x469.png)
 
 Under “Player Settings”, in the “Other Settings” tab, a check box “Virtual Reality Supported” exists.
 
@@ -92,7 +92,7 @@ If you are compiling the project for a **quad-buffered sequential stereo** displ
 
 If you are compiling the project for a **Side-by-Side, Top/Bottom stereo, or Dual Pipe** setup, **uncheck** “Virtual Reality Supported” as you wouldn’t need quad-buffered support.
 
-![Resolution settings](https://github.com/widve/UniCAVE/blob/master/Images/res-settings-768x467.png)
+![Resolution settings](Images/res-settings-768x467.png)
 
 Under “Resolution and Presentation”, uncheck the “Display Resolution Dialog” check box to prevent any popup of the dialog on clustered machines.  Uncheck “Default is Full Screen”, as well as “Run in Background”.  Under Default Resolution – enter the resolution of one machine of your system.  So if you are running one system with multiple displays, enter the total resolution of the system.  If you are running a cluster, enter the desktop resolution of one machine in the cluster (if the system has several different resolutions across the machine, this can be taken care of in some run-time flags as described below).  Also uncheck “Visible in Background”, “Allow Fullscreen Switch”, and “Force Single Instance”.
 

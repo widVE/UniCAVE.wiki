@@ -10,7 +10,7 @@ There are some potentially useful new features in UniCAVE-2018!
 
 Unless there is some form of synchronization, videos playing on different machines may run at slightly different speeds depending on a variety of factors including framerate. The `NetworkVideo` script takes care of synchronizing videos between different machines. Attach this script to a GameObject with a `VideoPlayer` script, and synchronization will happen.
 
-![NetworkVideo script](https://github.com/widVE/UniCAVE/blob/master/Images/video_sync.png)
+![NetworkVideo script](Images/video_sync.png)
 
 ## Correct for projector warping
 
@@ -18,11 +18,11 @@ If a projector is not exactly aligned with the projector screen, or the screen i
 
 To correct for this, the `PhysicalDisplayCalibration` script can be used, but some additional assets are needed. First, a simple unlit textured material should be created. To do this, create a new material in the assets folder and set it to the **Unlit/Texture** option in the Shader dropdown.
 
-![Unlit texture](https://github.com/widVE/UniCAVE/blob/master/Images/warp_mat.png)
+![Unlit texture](Images/warp_mat.png)
 
 Attach a `PhysicalDisplayCalibration` script to the GameObject that has your `PhysicalDisplay` script; the corners of the warp correction can be set (this uses OpenGL coordinates, in the range [-1, 1]). And also be sure to assign the material you created, so that your final script looks something like this.
 
-![PhysicalDisplayCalibration script](https://github.com/widVE/UniCAVE/blob/master/Images/dewarp.png)
+![PhysicalDisplayCalibration script](Images/dewarp.png)
 
 ## Calibrating Warp
 
@@ -35,43 +35,43 @@ Controls while running the built executable:
 
 Editing is simple: use the **arrow keys** to move the selected corner of the warp file until it is in the correct place. Then, press **Tab** to move on to the next vertex. Repeat this process until all vertices are in the correct place, then press **Enter** to move on to the next display. Repeat this process until all displays are calibrated.
 
-![RealtimeCalibrator](https://github.com/widVE/UniCAVE/blob/master/Images/realtimecalibrator.png)
+![RealtimeCalibrator](Images/realtimecalibrator.png)
 
 ## Blending Shader and Calibration Debug
 
 With two overlapping projectors, a blend region can be used to seamlessly merge the projector images together and avoid the appearance of gaps. UniCAVE can support this type of blending, and the **UW_PowerWall** prefab showcases this well, making use of the *edge_taper* shader, shown below.
 
-![Blending shader](https://github.com/widVE/UniCAVE/blob/master/Images/blend_shader-768x530.png)
+![Blending shader](Images/blend_shader-768x530.png)
 *Blending Shader. Blend size for each side of the projector can be configured with this shader. In general, the smaller the blend region, the better.*
 
-![Blending shader debug](https://github.com/widVE/UniCAVE/blob/master/Images/blend_shader_debug-768x530.png)
+![Blending shader debug](Images/blend_shader_debug-768x530.png)
 *Blending Shader Debug Mode. When calibrating overlapping projectors, this debug mode in the shader is useful. Align the red lines in order to achieve proper blending.*
 
 ## Proof of Concept for multi-projector calibration
 
-![Original projector overlap](https://github.com/widVE/UniCAVE/blob/master/Images/photograph4-1-768x576.jpg)  
+![Original projector overlap](Images/photograph4-1-768x576.jpg)  
 *Original projector overlap; This level of distortion is unacceptable.*
 
 
-![Initial calibration](https://github.com/widVE/UniCAVE/blob/master/Images/photograph3-1-768x576.jpg)  
+![Initial calibration](Images/photograph3-1-768x576.jpg)  
 *Initial calibration values.*
 
 
-![Closeup](https://github.com/widVE/UniCAVE/blob/master/Images/photograph5-1-1024x768.jpg)  
+![Closeup](Images/photograph5-1-1024x768.jpg)  
 *Close up of shader guidlines; the center redlines of each edge should be superimposed on one another.*
 
 
-![Outer edge correction](https://github.com/widVE/UniCAVE/blob/master/Images/photograph6-1-768x576.jpg)  
+![Outer edge correction](Images/photograph6-1-768x576.jpg)  
 *Outer edges moved to correct locations.*
 
 
-![More correction](https://github.com/widVE/UniCAVE/blob/master/Images/photograph2-1-768x576.jpg)  
+![More correction](Images/photograph2-1-768x576.jpg)  
 *More vertices corrected.*
 
 
-![Final correction](https://github.com/widVE/UniCAVE/blob/master/Images/photograph7-1-768x576.jpg)  
+![Final correction](Images/photograph7-1-768x576.jpg)  
 *All vertices in correct locations.*
 
 
-![Final result](https://github.com/widVE/UniCAVE/blob/master/Images/photograph-1-768x576.jpg)  
+![Final result](Images/photograph-1-768x576.jpg)  
 *Shader debug disabled, showing final result. Due to nonlinear effects of a mis-oriented projector, it is impossible to achieve a perfect seamless effect. To do that, the original projector regions would need to be perfectly rectangular.*

@@ -4,7 +4,7 @@ To install the UniCAVE package, first clone the UniCAVE repository somewhere on 
 
 Next, within an existing Unity project, open the Package Manager window. Select the <kbd>+</kbd> icon at the top left and click **Add package from disk...**
 
-![Image of Package Manager installation window](https://github.com/spsmith/UniCAVE/blob/master/Images/wYWaKTUSB1.png)
+![Image of Package Manager installation window](Images/wYWaKTUSB1.png)
 
 Navigate to the **UniCAVE/UniCAVE2019/Assets/UniCAVE** directory and select the file **package.json**.
 

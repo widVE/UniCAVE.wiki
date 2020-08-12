@@ -10,7 +10,7 @@
 
 ## Network Initialization
 
-![NetworkInitilization script](https://github.com/widVE/UniCAVE/blob/master/Images/Scripts/NetworkInitialization.png)
+![NetworkInitilization script](Images/Scripts/NetworkInitialization.png)
 
 This script automatically starts a server or tries to connect to the server, depending on whether the machine Unity is running on matches the Head Machine option. There are script variables for the server IP (which should be the LAN IP of the head node) and port, both of which can be overridden with command line options: 
 
@@ -26,37 +26,37 @@ This script needs a reference to a `NetworkManager`, which is the Unity Multipla
 
 ## Network Video
 
-![NetworkVideo script](https://github.com/widVE/UniCAVE/blob/master/Images/Scripts/NetworkVideo.png)
+![NetworkVideo script](Images/Scripts/NetworkVideo.png)
 
 The `NetworkVideo` script is used to synchronize video playback across multiple machines.
 
 ## UC Network 
 
-![UCNetworkscript](https://github.com/widVE/UniCAVE/blob/master/Images/Scripts/UCNetwork.png)
+![UCNetworkscript](Images/Scripts/UCNetwork.png)
 
 The `UCNetwork` script should be attached to the root GameObject that represents your CAVE setup. You should only need one `UCNetwork` script per scene. This script only runs on the head node machine, and is responsible for sending update information to the child node machines. `UCNetwork` needs a reference to a `HeadConfiguration` script, so that the `HeadConfiguration` GameObject can be updated by the server. The GameObject with the `UCNetwork` script attached can be moved and reoriented throughout the Unity scene, so make sure it is the parent of your `PhysicalDisplay` and `HeadConfiguration` GameObjects. 
 
 ## Head Configuration 
 
-![HeadConfiguration script](https://github.com/widVE/UniCAVE/blob/master/Images/Scripts/HeadConfiguration.png)
+![HeadConfiguration script](Images/Scripts/HeadConfiguration.png)
 
 The `HeadConfiguration` script contains eye separation and camera parameters. You should only need one `HeadConfiguration` script per scene. 
 
 ## VRPN Track
 
-![VRPNTrack script](https://github.com/widVE/UniCAVE/blob/master/Images/Scripts/VRPNTrack.png)
+![VRPNTrack script](Images/Scripts/VRPNTrack.png)
 
 Whatever GameObject the `VRPNTrack` script is attached to will be transformed to have the position and orientation of the real life tracker. For example, if you have a VRPN tracker attached to a user’s head or glasses, you can put attach a `VRPNTrack` script to your head object. 
 
 ## VRPN Input
 
-![VRPNInput script](https://github.com/widVE/UniCAVE/blob/master/Images/Scripts/VRPNInput.png)
+![VRPNInput script](Images/Scripts/VRPNInput.png)
 
 The `VRPNInput` script is used to receive input from a tracked controller or other device.
 
 ## Physical Display 
 
-![PhysicalDisplay script](https://github.com/widVE/UniCAVE/blob/master/Images/Scripts/PhysicalDisplay.png)
+![PhysicalDisplay script](Images/Scripts/PhysicalDisplay.png)
 
 For each real display in your CAVE setup, there should be one GameObject with a `PhysicalDisplay` script attached. The `PhysicalDisplay` script is designed to be extremely flexible so that it can be used on many types of CAVE setups. The `PhysicalDisplay` script contains most of the information about a display as it exists in the real world. Below is a labeled example of a `PhysicalDisplay`. 
 
@@ -86,7 +86,7 @@ Right Viewport | *(If Dual Pipe Enabled)* The bounds where the right eye should 
 
 ## Physical Display Manager 
 
-![PhysicalDisplayManager script](https://github.com/widVE/UniCAVE/blob/master/Images/Scripts/PhysicalDisplayManager.png)
+![PhysicalDisplayManager script](Images/Scripts/PhysicalDisplayManager.png)
 
 The `PhysicalDisplayManager` script allows multiple `PhysicalDisplay` objects to exist within one instance of Unity. For example, if your CAVE setup consists of three displays connected to one machine, your Unity scene would have three `PhysicalDisplay` objects. Ordinarily one would need to launch three instances of Unity to manage these three displays (this technique can be used for Multi-GPU setups to run each instance of Unity on a different GPU). If these `PhysicalDisplay` objects are attached to a `PhysicalDisplayManager`, only one instance of Unity can run which will control all three displays.
 
@@ -96,7 +96,7 @@ A good example implementation of `PhysicalDisplayManager` can be found in the **
 
 A basic setup consists of four parts: 
 
-![SampleScene hierarchy](https://github.com/widVE/UniCAVE/blob/master/Images/image4.png)
+![SampleScene hierarchy](Images/image4.png)
 
 1. A GameObject with Network Manager script and Network Initialization script (see below) 
 2. A GameObject with UCNetwork script attached 
@@ -107,7 +107,7 @@ Parts **2-4** involve simply configuring the respective scripts as described in 
 
 Object **1** in the Basic Setup:
 
-![Object 1](https://github.com/widVE/UniCAVE/blob/master/Images/image5-768x708.png)
+![Object 1](Images/image5-768x708.png)
 
 A. Disable “Auto Create Player” on the Network Manager Script
  

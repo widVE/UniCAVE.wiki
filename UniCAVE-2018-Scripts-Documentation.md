@@ -27,13 +27,13 @@ The `UCNetwork` script should be attached to the root GameObject that represents
 ## Head Configuration 
 The `HeadConfiguration` script contains eye separation and camera parameters. You should only need one `HeadConfiguration` script per scene. 
 
-![HeadConfiguration script](https://github.com/widVE/UniCAVE/blob/master/Images/image1-768x120.png)
+![HeadConfiguration script](Images/image1-768x120.png)
 
 ## VRPN Track
 
 Whatever GameObject the `VRPNTrack` script is attached to will be transformed to have the position and orientation of the real life tracker. For example, if you have a VRPN tracker attached to a user’s head or glasses, you can put attach a `VRPNTrack` script to your head object. 
 
-![VRPNTrack script](https://github.com/widVE/UniCAVE/blob/master/Images/image2-768x235.png)
+![VRPNTrack script](Images/image2-768x235.png)
 
 ## Physical Display 
 
@@ -41,7 +41,7 @@ For each real display in your CAVE setup, there should be one GameObject with a 
 
 The main function of a `PhysicalDisplay` is to render perform the calculations necessary so that the display in the real world appears as it should. This is accomplished by changing the projection matrix of the cameras on the `HeadConfiguration`. However, another important function is automatically positioning the window and camera viewports on the screen, so they appear as they should. For example in a dual pipe setup, the left and right eye must appear on different areas of the display for stereo 3D to work correctly; `PhysicalDisplay` takes care of this automatically (and is configured with the *Window Rect*, *Left Viewport*, and *Right Viewport* options). 
 
-![PhysicalDisplay script](https://github.com/widVE/UniCAVE/blob/master/Images/image3-768x456.png)]
+![PhysicalDisplay script](Images/image3-768x456.png)]
 
 Label | Name | Description
 --- | --- | ---
@@ -71,15 +71,15 @@ The `PhysicalDisplayManager` script allows multiple `PhysicalDisplay` objects to
 
 A good example implementation of `PhysicalDisplayManager` can be found in the **DualMonitorOneMachine** sample under *Prefabs/Basic*, in UniCAVE2019.
 
-![DualMonitorOneMachine](https://github.com/widVE/UniCAVE/blob/master/Images/media1.png)
+![DualMonitorOneMachine](Images/media1.png)
 
-![PhysicalDisplayManager script](https://github.com/widVE/UniCAVE/blob/master/Images/media0.png)
+![PhysicalDisplayManager script](Images/media0.png)
 
 ## Basic Custom Setup
 
 A basic setup consists of four parts: 
 
-![SampleScene hierarchy](https://github.com/widVE/UniCAVE/blob/master/Images/image4.png)
+![SampleScene hierarchy](Images/image4.png)
 
 1. A GameObject with Network Manager script and Network Initialization script (see below) 
 2. A GameObject with UCNetwork script attached 
@@ -90,7 +90,7 @@ Parts **2-4** involve simply configuring the respective scripts as described in 
 
 Object **1** in the Basic Setup:
 
-![Object 1](https://github.com/widVE/UniCAVE/blob/master/Images/image5-768x708.png)
+![Object 1](Images/image5-768x708.png)
 
 A. Disable “Auto Create Player” on the Network Manager Script
  
