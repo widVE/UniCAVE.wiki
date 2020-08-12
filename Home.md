@@ -6,7 +6,7 @@ If you're looking for info on what's new in the latest version of UniCAVE, [star
 
 ## Installation
 
-To install the latest version of UniCAVE, see [UniCAVE 2019 Package Installation](UniCAVE-2019:-Package-Installation).
+To install the latest version of UniCAVE, see [UniCAVE 2019 Package Installation](UniCAVE-2019-Package-Installation).
 
 To download UniCAVE example scenes, see the [Examples](Examples) page.
 
